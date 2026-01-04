@@ -1,0 +1,17 @@
+| No. | Column Name     | Data Type | Description                |
+| --: | --------------- | --------- | -------------------------- |
+|   1 | student_id      | Long      | Unique ID for each student |
+|   2 | first_name      | String    | Student first name         |
+|   3 | last_name       | String    | Student last name          |
+|   4 | email           | String    | Student email address      |
+|   5 | phone_number    | String    | Contact number             |
+|   6 | gender          | String    | Male / Female / Other      |
+|   7 | date_of_birth   | LocalDate | Student date of birth      |
+|   8 | course          | String    | Enrolled course            |
+|   9 | department      | String    | Department name            |
+|  10 | year_of_study   | Integer   | Current academic year      |
+|  11 | address         | String    | Student address            |
+|  12 | city            | String    | City name                  |
+|  13 | state           | String    | State name                 |
+|  14 | enrollment_date | LocalDate | Admission date             |
+|  15 | status          | String    | Active / Inactive          |
